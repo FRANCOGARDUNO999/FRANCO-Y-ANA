@@ -1,0 +1,18 @@
+INVITACIÓN WEB — FRANCO & ANA
+
+Archivos:
+- index.html: página web completa.
+- assets/portada.webp: fotografía principal.
+- assets/galeria-1.webp: fotografía de galería.
+
+Para probar:
+Abre index.html en un navegador. Para publicar gratis:
+1. Entra a https://github.com/new y crea un repositorio público, por ejemplo franco-y-ana-boda.
+2. Sube index.html y la carpeta assets (con las dos fotos) al repositorio.
+3. En Settings > Pages, selecciona Deploy from a branch, branch main, folder /(root), y guarda.
+4. GitHub te mostrará el enlace público.
+
+Notas:
+- RSVP abre WhatsApp con el nombre y número de asistentes; no guarda automáticamente una base de datos.
+- Google Calendar se configura con duración técnica inicial de 1 hora (4:00–5:00 PM); ajusta si la recepción tiene otra duración.
+- El mapa busca Dolmen Hotel Boutique en Google Maps. Verifica el pin exacto con el venue antes de compartir.
